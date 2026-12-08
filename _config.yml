@@ -4,3 +4,7 @@ title: William D. Graham
 show_download: true
 theme: jekyll-theme-modernist
 
+
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
